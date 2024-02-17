@@ -16,7 +16,7 @@ This guide will walk you through the steps to install fm-dx-webserver on a Linux
 
 ```bash
 sudo apt update
-sudo apt install git ffmpeg libssl-dev gcc -y
+sudo apt install git ffmpeg libssl-dev gcc make -y
 ```
 
 ### 2. Download git repositories

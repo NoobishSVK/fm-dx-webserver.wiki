@@ -41,7 +41,7 @@ sudo make install
 ### 5. Install Node.js via NVM
 
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 ```
 
 Close and reopen your terminal, or run `source ~/.bashrc` to apply changes.
@@ -76,4 +76,4 @@ xdrd -p password -b
 node .
 ```
 
-This will start fm-dx-webserver. You can now access it using your Linux machine IP.
+This will start fm-dx-webserver. You can now access it using your Linux machine IP and continue with the web-based configuration.

@@ -38,7 +38,12 @@ cd xdrd
 sudo make install
 ```
 
-### 5. Install Node.js via NVM
+### 5. Add yourself to the dialout group (so you can access your TEF)
+```bash
+sudo usermod -a -G dialout $USER
+```
+
+### 6. Install Node.js via NVM
 
 ```bash
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
@@ -52,25 +57,25 @@ Then install Node.js:
 nvm install node
 ```
 
-### 6. Download fm-dx-webserver via Git
+### 7. Download fm-dx-webserver via Git
 
 ```bash
 git clone https://github.com/noobishsvk/fm-dx-webserver.git
 ```
 
-### 7. Install Dependencies
+### 8. Install Dependencies
 
 ```bash
 cd fm-dx-webserver
 npm install
 ```
-### 8. Run xdrd in the background (change password to the password you want to use)
+### 9. Run xdrd in the background (change password to the password you want to use)
 
 ```bash
 xdrd -p password -b
 ```
 
-### 9. Run fm-dx-webserver from the fm-dx-webserver folder:
+### 10. Run fm-dx-webserver from the fm-dx-webserver folder:
 
 ```bash
 node .

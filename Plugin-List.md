@@ -7,5 +7,20 @@ Install at your own risk.
 ### Station Logos:
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
 **Description:** This plugin adds station logos to your webserver.   
-**Download:** [GitHub](https://github.com/Highpoint2000/webserver-station-logos/releases)  
+**Download:** [GitHub](https://github.com/Highpoint2000/webserver-station-logos)  
 ***
+
+### Current Weather:
+**Author:** [Noobish](https://github.com/NoobishSVK/)  
+**Description:** This plugin adds station logos to your webserver.   
+**Download:** [GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-weather)  
+***
+
+
+### Station Logos:
+**Author:** [NO2CW](https://github.com/NO2CW/)  
+**Description:** This plugin adds station logos to your webserver.   
+**Download:** [GitHub]( https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter)  
+***
+
+

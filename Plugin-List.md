@@ -12,14 +12,14 @@ Install at your own risk.
 
 ### Current Weather:
 **Author:** [Noobish](https://github.com/NoobishSVK/)  
-**Description:** This plugin adds station logos to your webserver.   
+**Description:** Plugin that shows weather, suitable for FM-DX Webserver 1.2.0 or newer.
 **Download:** [GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-weather)  
 ***
 
 
-### Analog Signal M eter:
+### Analog Signal Meter:
 **Author:** [NO2CW](https://github.com/NO2CW/)  
-**Description:** This plugin adds station logos to your webserver.   
+**Description:** FM DX Webserver additional retro style analog signal meter   
 **Download:** [GitHub]( https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter)  
 ***
 

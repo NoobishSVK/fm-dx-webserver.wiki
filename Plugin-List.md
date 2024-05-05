@@ -17,7 +17,7 @@ Install at your own risk.
 ***
 
 
-### Station Logos:
+### Analog Signal M eter:
 **Author:** [NO2CW](https://github.com/NO2CW/)  
 **Description:** This plugin adds station logos to your webserver.   
 **Download:** [GitHub]( https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter)  

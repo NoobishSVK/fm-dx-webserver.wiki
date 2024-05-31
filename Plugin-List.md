@@ -39,3 +39,9 @@ Install at your own risk.
 **Description:** This is a simple webserver plugin which allows you to use a "retro" 7 segment display font, replacing the font used for the PS, PI, frequency and signal meter.
 **Download:** [GitHub](https://github.com/ryangontv/dx-retro-font/)  
 ***
+
+### Signal Meter:
+**Author:** [AmateurRadioDude](https://github.com/AmateurRadioDude/)  
+**Description:** This plugin displays a signal meter below the signal data.
+**Download:** [GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-S-Meter)  
+***

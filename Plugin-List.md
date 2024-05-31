@@ -16,11 +16,26 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-weather)  
 ***
 
-
 ### Analog Signal Meter:
 **Author:** [NO2CW](https://github.com/NO2CW/)  
 **Description:** FM DX Webserver additional retro style analog signal meter   
 **Download:** [GitHub]( https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter)  
 ***
 
+### Analog Signal Meter:
+**Author:** [NO2CW](https://github.com/NO2CW/)  
+**Description:** This plugin replaces the frequency displayed with png files that represent the frequency. it allows the use of creative frequency display without the use of special fonts. 
+**Download:** [GitHub](https://github.com/NO2CW/FM-DX-Webserver-Freq-Display)  
+***
 
+### Scanner:
+**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
+**Description:** The plugin installs two control buttons to start an automatic scanning process. As soon as a station with RDS information is detected, the process stops. 
+**Download:** [GitHub](https://github.com/Highpoint2000/webserver-scanner/releases)  
+***
+
+### DX Retro Font:
+**Author:** [Ryan](https://github.com/ryangontv/)  
+**Description:** This is a simple webserver plugin which allows you to use a "retro" 7 segment display font, replacing the font used for the PS, PI, frequency and signal meter.
+**Download:** [GitHub](https://github.com/ryangontv/dx-retro-font/)  
+***

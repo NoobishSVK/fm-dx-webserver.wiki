@@ -1,7 +1,7 @@
 # Plugin list
 To install your plugins, simply copy the plugin contents to the **plugins** folder. 
 
-These plugins are maintained by community members, not the FMDX.org administrators, for plugin support, contact the corresponding creator.
+These plugins are maintained by community members. For plugin support, contact the corresponding creator.
 Install at your own risk. 
 
 ## Features

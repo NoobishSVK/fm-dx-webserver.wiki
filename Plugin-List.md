@@ -1,47 +1,73 @@
+# Plugin list
 To install your plugins, simply copy the plugin contents to the **plugins** folder. 
 
 These plugins are maintained by community members, who are responsible for maintaining them.
 Install at your own risk. 
 
-
-### Station Logos:
+## Features
+### Station Logos
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
 **Description:** This plugin adds station logos to your webserver.   
 **Download:** [GitHub](https://github.com/Highpoint2000/webserver-station-logos)  
 ***
 
-### Current Weather:
+### Current Weather
 **Author:** [Noobish](https://github.com/NoobishSVK/)  
-**Description:** Plugin that shows weather, suitable for FM-DX Webserver 1.2.0 or newer.
+**Description:** Plugin that shows weather, suitable for FM-DX Webserver 1.2.0 or newer.   
 **Download:** [GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-weather)  
 ***
 
-### Analog Signal Meter:
+### Scanner
+**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
+**Description:** This plugin adds two control buttons to start an automatic scanning process. As soon as a station with RDS information is detected, the process stops.    
+**Download:** [GitHub](https://github.com/Highpoint2000/webserver-scanner/releases)  
+***
+
+### Logger
+**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
+**Description:** This plugin adds an RDS log panel with an easy export to FMLIST.    
+**Download:** [GitHub](https://github.com/Highpoint2000/webserver-logger/releases)  
+***
+
+### USA PI Decode
+**Author:** [asherrf](https://github.com/asherrf/)  
+**Description:** This plugin adds a panel that shows decoded callsign for the received station.    
+**Download:** [GitHub](https://github.com/asherrf/USA-PI-Decode)  
+***
+
+### Automute
+**Author:** [PE5PVB](https://github.com/PE5PVB/)  
+**Description:** This plugin adds an auto-mute button (squelch).    
+**Download:** [GitHub](https://github.com/PE5PVB/automute)  
+***
+
+## UI enhancements
+### DX Retro Font:
+**Author:** [Ryan](https://github.com/ryangontv/)  
+**Description:** This is a simple webserver plugin which allows you to use a "retro" 7 segment display font, replacing the font used for the PS, PI, frequency and signal meter.    
+**Download:** [GitHub](https://github.com/ryangontv/dx-retro-font/)  
+***
+
+### Signal Meter
+**Author:** [AmateurRadioDude](https://github.com/AmateurRadioDude/)  
+**Description:** This plugin displays a signal meter below the signal data.    
+**Download:** [GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-S-Meter)  
+***
+
+### Analog Signal Meter
 **Author:** [NO2CW](https://github.com/NO2CW/)  
 **Description:** FM DX Webserver additional retro style analog signal meter   
 **Download:** [GitHub]( https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter)  
 ***
 
-### Analog Signal Meter:
+### Custom frequency bar
 **Author:** [NO2CW](https://github.com/NO2CW/)  
-**Description:** This plugin replaces the frequency displayed with png files that represent the frequency. it allows the use of creative frequency display without the use of special fonts. 
+**Description:** This plugin replaces the frequency displayed with png files that represent the frequency. it allows the use of creative frequency display without the use of special fonts.    
 **Download:** [GitHub](https://github.com/NO2CW/FM-DX-Webserver-Freq-Display)  
 ***
 
-### Scanner:
-**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
-**Description:** The plugin installs two control buttons to start an automatic scanning process. As soon as a station with RDS information is detected, the process stops. 
-**Download:** [GitHub](https://github.com/Highpoint2000/webserver-scanner/releases)  
-***
-
-### DX Retro Font:
-**Author:** [Ryan](https://github.com/ryangontv/)  
-**Description:** This is a simple webserver plugin which allows you to use a "retro" 7 segment display font, replacing the font used for the PS, PI, frequency and signal meter.
-**Download:** [GitHub](https://github.com/ryangontv/dx-retro-font/)  
-***
-
-### Signal Meter:
-**Author:** [AmateurRadioDude](https://github.com/AmateurRadioDude/)  
-**Description:** This plugin displays a signal meter below the signal data.
-**Download:** [GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-S-Meter)  
+### Webserver station memory
+**Author:** [Mateusz Chyła](https://github.com/mateuszzpl/)  
+**Description:** This plugin adds visual clickable presets with logos to the webserver UI.    
+**Download:** [GitHub](https://github.com/mateuszzpl/webserver-station-memory)  
 ***

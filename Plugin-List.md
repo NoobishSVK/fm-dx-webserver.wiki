@@ -29,11 +29,12 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/Highpoint2000/webserver-logger/releases)  
 ***
 
-### USA PI Decode
-**Author:** [asherrf](https://github.com/asherrf/)  
-**Description:** This plugin adds a panel that shows decoded callsign for the received station.    
-**Download:** [GitHub](https://github.com/asherrf/USA-PI-Decode)  
+### Logger
+**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
+**Description:** This plugin notifies you of DX receptions via email.     
+**Download:** [GitHub](https://github.com/Highpoint2000/DX-Alert/releases)  
 ***
+
 
 ### Automute
 **Author:** [PE5PVB](https://github.com/PE5PVB/)  
@@ -41,7 +42,19 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/PE5PVB/automute)  
 ***
 
+### USA PI Decode
+**Author:** [asherrf](https://github.com/asherrf/)  
+**Description:** This plugin adds a panel that shows decoded callsign for the received station.    
+**Download:** [GitHub](https://github.com/asherrf/USA-PI-Decode)  
+***
+
 ## UI enhancements
+### Custom themes:
+**Author:** [Noobish](https://github.com/noobishsvk/)  
+**Description:** This plugin adds the option to add custom themes, which the user can use.   
+**Download:** [GitHub](https://github.com/noobishsvk/fm-dx-webserver-plugin-themes)
+***
+
 ### DX Retro Font:
 **Author:** [Ryan](https://github.com/ryangontv/)  
 **Description:** This is a simple webserver plugin which allows you to use a "retro" 7 segment display font, replacing the font used for the PS, PI, frequency and signal meter.    

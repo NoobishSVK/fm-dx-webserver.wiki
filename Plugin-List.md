@@ -29,7 +29,7 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/Highpoint2000/webserver-logger/releases)  
 ***
 
-### Logger
+### DX Alert
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
 **Description:** This plugin notifies you of DX receptions via email.     
 **Download:** [GitHub](https://github.com/Highpoint2000/DX-Alert/releases)  

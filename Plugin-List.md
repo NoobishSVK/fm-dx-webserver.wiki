@@ -35,6 +35,11 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/Highpoint2000/DX-Alert/releases)  
 ***
 
+### Extended description 
+**Author:** [Noobish](https://github.com/NoobishSVK/)  
+**Description:** A plugin that adds extended description with rich text editing features.    
+**Download:** [GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-extended-desc)  
+***
 
 ### Automute
 **Author:** [PE5PVB](https://github.com/PE5PVB/)  
@@ -47,6 +52,13 @@ Install at your own risk.
 **Description:** This plugin adds a panel that shows decoded callsign for the received station.    
 **Download:** [GitHub](https://github.com/asherrf/USA-PI-Decode)  
 ***
+
+### PSTRotator 
+**Author:** [HIGHPOINT](https://github.com/HIGHPOINT2000/)  
+**Description:** A plugin that adds support for PST Rotators and shows their current azimuth in the webserver UI.    
+**Download:** [GitHub](https://github.com/Highpoint2000/PSTRotator/releases)  
+***
+
 
 ## UI enhancements
 ### Custom themes:

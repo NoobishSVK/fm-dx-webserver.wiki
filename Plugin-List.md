@@ -5,6 +5,13 @@ These plugins are maintained by community members. For plugin support, contact t
 Install at your own risk. 
 
 ## Features
+
+### Stream
+**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
+**Description:** This plugin provides a Stream button which can be used to access a direct link to the live stream.   
+**Download:** [GitHub](https://github.com/Highpoint2000/stream)  
+***
+
 ### Station Logos
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
 **Description:** This plugin adds station logos to your webserver.   

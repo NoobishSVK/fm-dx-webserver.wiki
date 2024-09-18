@@ -14,7 +14,7 @@ Install at your own risk.
 
 ### Frequency Link
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
-**Description:** This browser extension plugin links frequency databases or Logfiles (e.g. fmdx.pl, fmscan.org, db.wtfda.org and others) with the FMDX web server.   
+**Description:** This browser extension plugin links frequency databases or log files (e.g. fmdx.pl, fmscan.org, db.wtfda.org and others) to the FMDX web server so that they can access the frequency directly.   
 **Download:** [GitHub](https://github.com/Highpoint2000/FrequencyLink)  
 ***
 

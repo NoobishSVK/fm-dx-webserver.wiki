@@ -6,6 +6,18 @@ Install at your own risk.
 
 ## Features
 
+### Live Map
+**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
+**Description:** This plugin shows the detected reception (PI code/station ID) in realtime on a map.   
+**Download:** [GitHub](https://github.com/Highpoint2000/LiveMap)  
+***
+
+### Frequency Link
+**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
+**Description:** This browser extension plugin links frequency databases or Logfiles (e.g. fmdx.pl, fmscan.org, db.wtfda.org and others) with the FMDX web server.   
+**Download:** [GitHub](https://github.com/Highpoint2000/FrequencyLink)  
+***
+
 ### Stream
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
 **Description:** This plugin provides a Stream button which can be used to access a direct link to the live stream.   

@@ -8,7 +8,7 @@ Install at your own risk.
 
 ### Live Map
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
-**Description:** This plugin shows the detected reception (PI code/station ID) in realtime on a map.   
+**Description:** This plugin shows the detected reception (PI code/station ID) in realtime on a map and frequency list.   
 **Download:** [GitHub](https://github.com/Highpoint2000/LiveMap)  
 ***
 

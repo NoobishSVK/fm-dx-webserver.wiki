@@ -92,6 +92,12 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/ryangontv/dx-retro-font/)  
 ***
 
+### Peak Meter
+**Author:** [Highpoint](https://github.com/Highpoint2000/)  
+**Description:** The plugin displays the current audio level. The box provided also integrates the Signal Meter Plugin.    
+**Download:** [GitHub](https://github.com/Highpoint2000/PeakMeter)  
+***
+
 ### Signal Meter
 **Author:** [AmateurRadioDude](https://github.com/AmateurRadioDude/)  
 **Description:** This plugin displays a signal meter below the signal data.    

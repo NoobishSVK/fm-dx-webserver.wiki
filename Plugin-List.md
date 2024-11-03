@@ -6,6 +6,12 @@ Install at your own risk.
 
 ## Features
 
+### Screenshot
+**Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
+**Description:** This plugin generates screenshots of the web server. 
+**Download:** [GitHub](https://github.com/Highpoint2000/webserver-screenshot)  
+***
+
 ### Live Map
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
 **Description:** This plugin shows the detected reception (PI code/station ID) in realtime on a map and frequency list.   

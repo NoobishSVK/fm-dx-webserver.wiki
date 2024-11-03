@@ -8,7 +8,7 @@ Install at your own risk.
 
 ### Screenshot
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
-**Description:** This plugin generates screenshots of the web server.
+**Description:** This plugin generates screenshots of the web server.   
 **Download:** [GitHub](https://github.com/Highpoint2000/webserver-screenshot)
 ***
 

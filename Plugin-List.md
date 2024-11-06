@@ -84,6 +84,12 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/Highpoint2000/PSTRotator/releases)  
 ***
 
+### CanLogServer
+**Author:** [HIGHPOINT](https://github.com/HIGHPOINT2000/)  
+**Description:** This plugin provides a central server to manage the FMLIST logs and DX alerts.   
+**Download:** [GitHub](github.com/Highpoint2000/canlog-server/releases/)
+***
+
 
 ## UI enhancements
 ### Custom themes:

@@ -9,7 +9,7 @@ Install at your own risk.
 ### Time Display
 **Author:** [HIGHPOINT](https://github.com/Highpoint2000/)  
 **Description:** This plugin provides a time display (UTC/LOCAL) for the FM-DX web server.   
-**Download:** [GitHub](https://github.com/Highpoint2000/LiveMap)  
+**Download:** [GitHub](https://github.com/Highpoint2000/webserver-time)  
 ***
 
 ### Screenshot

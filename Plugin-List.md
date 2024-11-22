@@ -93,7 +93,7 @@ Install at your own risk.
 ### CanLogServer
 **Author:** [HIGHPOINT](https://github.com/HIGHPOINT2000/)  
 **Description:** This plugin provides a central server to manage the FMLIST logs and DX alerts.   
-**Download:** [GitHub](github.com/Highpoint2000/canlog-server/releases/)
+**Download:** [GitHub](https://github.com/Highpoint2000/canlog-server)
 ***
 
 

@@ -96,6 +96,12 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/Highpoint2000/canlog-server)
 ***
 
+### Spectrum Graph
+**Author:** [AmateurAudioDude](https://github.com/AmateurAudioDude/)  
+**Description:** A plugin that scans the FM radio band in under 1.5 seconds, then displays it in a spectrum window.   
+**Download:** [GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph)
+***
+
 
 ## UI enhancements
 ### Custom themes:

@@ -110,9 +110,9 @@ Install at your own risk.
 **Download:** [GitHub](https://github.com/noobishsvk/fm-dx-webserver-plugin-themes)
 ***
 
-### DX Retro Font:
+### DX Retro Font
 **Author:** [Ryan](https://github.com/ryangontv/)  
-**Description:** This is a simple webserver plugin which allows you to use a "retro" 7 segment display font, replacing the font used for the PS, PI, frequency and signal meter.    
+**Description:** This is a simple webserver plugin which allows you to use a custom display font, replacing the font used for the PS, PI, frequency and signal meter. It can be changed client-side or turned off completely.   
 **Download:** [GitHub](https://github.com/ryangontv/dx-retro-font/)  
 ***
 

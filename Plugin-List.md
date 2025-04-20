@@ -37,7 +37,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 |--------|--------|-------------|----------|
 | **Station Logos** | [Highpoint2000](https://github.com/Highpoint2000/) | Displays logos for received stations. | [💾 GitHub](https://github.com/Highpoint2000/webserver-station-logos) |
 | **Extended Description** | [Noobish](https://github.com/NoobishSVK/) | Adds a rich text description field to logs. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-extended-desc) |
-| **Webserver Station Memory** | [mateuszzpl](https://github.com/mateuszzpl/) | Adds clickable station presets with logos. | [💾 GitHub](https://github.com/mateuszzpl/webserver-station-memory) |
+| **Station Memory** | [mateuszzpl](https://github.com/mateuszzpl/) | Adds clickable station presets with logos. | [💾 GitHub](https://github.com/mateuszzpl/webserver-station-memory) |
 | **Peak Meter** | [Highpoint2000](https://github.com/Highpoint2000/) | Displays audio level and integrates with Signal Meter plugin. | [💾 GitHub](https://github.com/Highpoint2000/PeakMeter) |
 | **Signal Meter** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Displays a signal meter below signal data. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-S-Meter) |
 | **Analog Signal Meter** | [NO2CW](https://github.com/NO2CW/) | Retro-style analog signal meter UI. | [💾 GitHub](https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter) |

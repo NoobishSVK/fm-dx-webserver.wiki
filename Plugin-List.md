@@ -61,7 +61,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 
 | Plugin | Author | Description | Download |
 |--------|--------|-------------|----------|
-| **Signal Meter** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Adds an user activity monitoring and the option to auto-kick inactive users. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Inactivity-Monitor) |
+| **Inactivity monitor** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Adds an user activity monitoring and the option to auto-kick inactive users. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Inactivity-Monitor) |
 | **Automute (Squelch)** | [PE5PVB](https://github.com/PE5PVB/) | Adds auto-mute button based on signal loss. | [💾 GitHub](https://github.com/PE5PVB/automute) |
 | **USA PI Decode** | [asherrf](https://github.com/asherrf/) | Decodes US PI codes into callsigns. | [💾 GitHub](https://github.com/asherrf/USA-PI-Decode) |
 | **PSTRotator** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds support for PST rotators with azimuth display. | [💾 GitHub](https://github.com/Highpoint2000/PSTRotator/releases) |

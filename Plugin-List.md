@@ -26,16 +26,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Frequency Link** | [Highpoint2000](https://github.com/Highpoint2000/) | Links external DBs (fmscan, WTFDA, etc.) to FMDX frequencies. | [💾 GitHub](https://github.com/Highpoint2000/FrequencyLink) |
 | **Stream Button** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds a live stream button for direct access. | [💾 GitHub](https://github.com/Highpoint2000/stream) |
 | **Live Map** | [Highpoint2000](https://github.com/Highpoint2000/) | Real-time map of detected stations and frequency list. | [💾 GitHub](https://github.com/Highpoint2000/LiveMap) |
-
----
-
-## 🗺️ Mapping & Visualization
-
-| Plugin | Author | Description | Download |
-|--------|--------|-------------|----------|
-| **Peak Meter** | [Highpoint2000](https://github.com/Highpoint2000/) | Displays audio level and integrates with Signal Meter plugin. | [💾 GitHub](https://github.com/Highpoint2000/PeakMeter) |
-| **Signal Meter** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Displays a signal meter below signal data. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-S-Meter) |
-| **Analog Signal Meter** | [NO2CW](https://github.com/NO2CW/) | Retro-style analog signal meter UI. | [💾 GitHub](https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter) |
+| **Audio Recorder** | [Adam Wisher](https://github.com/mrwish7/webserver-audio/) | Record audio in real time and save it as an mp3. | [💾 GitHub](https://github.com/mrwish7/webserver-audio-recorder) |
 
 ---
 
@@ -44,10 +35,11 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | Plugin | Author | Description | Download |
 |--------|--------|-------------|----------|
 | **Station Logos** | [Highpoint2000](https://github.com/Highpoint2000/) | Displays logos for received stations. | [💾 GitHub](https://github.com/Highpoint2000/webserver-station-logos) |
-| **Simple clock** | [Overland-DX](https://github.com/Overland-DX/) | Adds a simple clock to the top bar. | [💾 GitHub](https://github.com/Overland-DX/simple-utc-clock-plugin) |
 | **Extended Description** | [Noobish](https://github.com/NoobishSVK/) | Adds a rich text description field to logs. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-extended-desc) |
 | **Webserver Station Memory** | [mateuszzpl](https://github.com/mateuszzpl/) | Adds clickable station presets with logos. | [💾 GitHub](https://github.com/mateuszzpl/webserver-station-memory) |
-| **Time Display** | [Highpoint2000](https://github.com/Highpoint2000/) | Shows a movable UTC/Local clock in the UI. | [💾 GitHub](https://github.com/Highpoint2000/webserver-time) |
+| **Peak Meter** | [Highpoint2000](https://github.com/Highpoint2000/) | Displays audio level and integrates with Signal Meter plugin. | [💾 GitHub](https://github.com/Highpoint2000/PeakMeter) |
+| **Signal Meter** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Displays a signal meter below signal data. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-S-Meter) |
+| **Analog Signal Meter** | [NO2CW](https://github.com/NO2CW/) | Retro-style analog signal meter UI. | [💾 GitHub](https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter) |
 
 ---
 
@@ -58,6 +50,8 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Custom Themes** | [Noobish](https://github.com/noobishsvk/) | Adds support for user-selectable custom themes. | [💾 GitHub](https://github.com/noobishsvk/fm-dx-webserver-plugin-themes) |
 | **DX Retro Font** | [ryangontv](https://github.com/ryangontv/) | Replaces fonts for PS/PI/Frequency with retro-styled options. | [💾 GitHub](https://github.com/ryangontv/dx-retro-font/) |
 | **Custom Frequency Bar** | [NO2CW](https://github.com/NO2CW/) | Replaces frequency display with PNG-based visuals. | [💾 GitHub](https://github.com/NO2CW/FM-DX-Webserver-Freq-Display) |
+| **Simple clock** | [Overland-DX](https://github.com/Overland-DX/) | Adds a simple clock to the top bar. | [💾 GitHub](https://github.com/Overland-DX/simple-utc-clock-plugin) |
+| **Time Display** | [Highpoint2000](https://github.com/Highpoint2000/) | Shows a movable UTC/Local clock in the UI. | [💾 GitHub](https://github.com/Highpoint2000/webserver-time) |
 
 ---
 
@@ -65,6 +59,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 
 | Plugin | Author | Description | Download |
 |--------|--------|-------------|----------|
+| **Signal Meter** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Adds an user activity monitoring and the option to auto-kick inactive users. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Inactivity-Monitor) |
 | **Automute (Squelch)** | [PE5PVB](https://github.com/PE5PVB/) | Adds auto-mute button based on signal loss. | [💾 GitHub](https://github.com/PE5PVB/automute) |
 | **USA PI Decode** | [asherrf](https://github.com/asherrf/) | Decodes US PI codes into callsigns. | [💾 GitHub](https://github.com/asherrf/USA-PI-Decode) |
 | **PSTRotator** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds support for PST rotators with azimuth display. | [💾 GitHub](https://github.com/Highpoint2000/PSTRotator/releases) |

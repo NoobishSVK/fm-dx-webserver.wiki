@@ -21,12 +21,13 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 
 | Plugin | Author | Description | Download |
 |--------|--------|-------------|----------|
+| **Server list** | [Noobish](https://github.com/NoobishSVK/) | Adds linking of multiple servers through the description panel. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-server-list) |
 | **DX Alert** | [Highpoint2000](https://github.com/Highpoint2000/) | Sends DX reception alerts via email. | [💾 GitHub](https://github.com/Highpoint2000/DX-Alert/releases) |
-| **CanLogServer** | [Highpoint2000](https://github.com/Highpoint2000/) | Central server for managing FMLIST logs and DX alerts. | [💾 GitHub](https://github.com/Highpoint2000/canlog-server) |
-| **Frequency Link** | [Highpoint2000](https://github.com/Highpoint2000/) | Links external DBs (fmscan, WTFDA, etc.) to FMDX frequencies. | [💾 GitHub](https://github.com/Highpoint2000/FrequencyLink) |
-| **Stream Button** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds a live stream button for direct access. | [💾 GitHub](https://github.com/Highpoint2000/stream) |
 | **Live Map** | [Highpoint2000](https://github.com/Highpoint2000/) | Real-time map of detected stations and frequency list. | [💾 GitHub](https://github.com/Highpoint2000/LiveMap) |
 | **Audio Recorder** | [Adam Wisher](https://github.com/mrwish7/webserver-audio/) | Record audio in real time and save it as an mp3. | [💾 GitHub](https://github.com/mrwish7/webserver-audio-recorder) |
+| **Stream Button** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds a live stream button for direct access. | [💾 GitHub](https://github.com/Highpoint2000/stream) |
+| **CanLogServer** | [Highpoint2000](https://github.com/Highpoint2000/) | Central server for managing FMLIST logs and DX alerts. | [💾 GitHub](https://github.com/Highpoint2000/canlog-server) |
+| **Frequency Link** | [Highpoint2000](https://github.com/Highpoint2000/) | Links external DBs (fmscan, WTFDA, etc.) to FMDX frequencies. | [💾 GitHub](https://github.com/Highpoint2000/FrequencyLink) |
 
 ---
 

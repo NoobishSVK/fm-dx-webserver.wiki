@@ -70,5 +70,5 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 
 ## 💡 Want to Contribute?
 
-Have a plugin of your own? Submit it via [GitHub Issues](https://github.com/NoobishSVK/fm-dx-webserver/issues/new?template=plugin_submission.md) or open a Pull Request.
+Have a plugin of your own? Submit it via [Discord](https://discord.gg/ZAVNdS74mC) or open a wiki request.
 

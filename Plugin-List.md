@@ -22,6 +22,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | Plugin | Author | Description | Download |
 |--------|--------|-------------|----------|
 | **Server list** | [Noobish](https://github.com/NoobishSVK/) | Adds linking of multiple servers through the description panel. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-server-list) |
+| **ES Alert** | [Highpoint2000](https://github.com/Highpoint2000/) | Displays toast notifications when ES alarms are triggered. | [💾 GitHub](https://github.com/Highpoint2000/ES-Alert/releases) |
 | **DX Alert** | [Highpoint2000](https://github.com/Highpoint2000/) | Sends DX reception alerts via email. | [💾 GitHub](https://github.com/Highpoint2000/DX-Alert/releases) |
 | **Live Map** | [Highpoint2000](https://github.com/Highpoint2000/) | Real-time map of detected stations and frequency list. | [💾 GitHub](https://github.com/Highpoint2000/LiveMap) |
 | **Audio Recorder** | [Adam Wisher](https://github.com/mrwish7/webserver-audio/) | Record audio in real time and save it as an mp3. | [💾 GitHub](https://github.com/mrwish7/webserver-audio-recorder) |

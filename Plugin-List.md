@@ -14,6 +14,8 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Spectrum Graph** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Scans the FM band and visualizes it in a spectrum window. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph) |
 | **Logger** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds an RDS log panel and export function for FMLIST. | [💾 GitHub](https://github.com/Highpoint2000/webserver-logger/releases) |
 | **Scanner** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds auto-scanning buttons, stops on RDS detection. | [💾 GitHub](https://github.com/Highpoint2000/webserver-scanner/releases) |
+| **GPS** | [Highpoint2000](https://github.com/Highpoint2000/) | Provides GPS data for the FM-DX web server. | [💾 GitHub](https://github.com/Highpoint2000/GPS/releases) |
+
 
 ---
 

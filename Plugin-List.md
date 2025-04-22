@@ -31,6 +31,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Stream Button** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds a live stream button for direct access. | [💾 GitHub](https://github.com/Highpoint2000/stream) |
 | **CanLogServer** | [Highpoint2000](https://github.com/Highpoint2000/) | Central server for managing FMLIST logs and DX alerts. | [💾 GitHub](https://github.com/Highpoint2000/canlog-server) |
 | **Frequency Link** | [Highpoint2000](https://github.com/Highpoint2000/) | Links external DBs (fmscan, WTFDA, etc.) to FMDX frequencies. | [💾 GitHub](https://github.com/Highpoint2000/FrequencyLink) |
+| **URDS Uploader** | [Highpoint2000](https://github.com/Highpoint2000/) | Provides automaticly and manual upload functions for the scanner plugin. | [💾 GitHub](https://github.com/Highpoint2000/URDSupload) |
 
 ---
 

@@ -222,6 +222,8 @@
     sudo nano /etc/systemd/system/fm-dx-webserver.service
     ```
 
+When not using xdrd remove the Requires=xdrd.service
+
   Insert the following content:
 
   ```ini

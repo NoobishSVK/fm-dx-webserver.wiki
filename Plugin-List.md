@@ -74,6 +74,14 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 
 ---
 
+## ✨ Alternative clients
+
+| Name | Author | Description | Download |
+|--------|--------|-------------|----------|
+| fm-dx-console | [Bkram](https://github.com/bkram/)|Multi platform console client *text based*.|https://github.com/bkram/fm-dx-console|
+
+---
+
 ## 💡 Want to Contribute?
 
 Have a plugin of your own? Submit it via [Discord](https://discord.gg/ZAVNdS74mC) or open a wiki request.

@@ -210,7 +210,7 @@ If you receive an error like this
 Run the command below
 
 ```bash
-suo apt-get install -y alsa-utils
+sudo apt-get install -y alsa-utils
 ```
 
 Add your user to the `audio` group so it can access audio devices:

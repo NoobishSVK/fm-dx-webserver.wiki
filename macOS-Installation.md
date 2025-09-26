@@ -1,4 +1,4 @@
-# FM-DX Webserve macOS Installation
+# FM-DX Webserver macOS Installation
 
 ## Requirements
 

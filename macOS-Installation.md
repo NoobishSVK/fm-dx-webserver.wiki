@@ -71,6 +71,22 @@ When macOS requests permission for “Terminal” to access the audio device, cl
 
 Your fm-dx-webserver is now ready for use.
 
+
+## Upgrading fm-dx-webserver
+
+Before upgrading, consider backing up your current fm-dx-webserver directory.
+
+In your fm-dx-webserver directory run:
+
+```zsh
+git pull
+```
+Restart your fm-dx-webserver, by pressing ctrl-c and running the command below.
+
+```zsh
+npm run webserver
+```
+
 ## Caveat
 
 With some TEF Headless units, a firmware upgrade may be required if the audio device cannot be selected.

@@ -2,10 +2,10 @@
 
 ## Requirements
 
-* Homebrew installed (see [[brew.sh](https://brew.sh/)](https://brew.sh))
-* A suitable TEF receiver (e.g., Headless unit) connected via USB
-* A macOS-compatible audio card (required for non-Headless units)
-* An open terminal window
+* Homebrew installed, see [brew.sh](https://brew.sh/).
+* A suitable TEF receiver (e.g., Headless unit) connected via USB.
+* A macOS-compatible audio card (required for non-Headless units).
+* An open terminal window.
 
 ## Preparation
 

@@ -47,6 +47,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Peak Meter** | [Highpoint2000](https://github.com/Highpoint2000/) | Displays audio level and integrates with Signal Meter plugin. | [💾 GitHub](https://github.com/Highpoint2000/PeakMeter) |
 | **Signal Meter** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Displays a signal meter below signal data. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-S-Meter) |
 | **Analog Signal Meter** | [NO2CW](https://github.com/NO2CW/) | Retro-style analog signal meter UI. | [💾 GitHub](https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter) |
+| **Announcement Bar** | [simsnet](https://github.com/simsnet/) | Simple, scrolling announcement bar. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Announcement-Bar) |
 
 ---
 

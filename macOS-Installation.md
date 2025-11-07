@@ -90,3 +90,69 @@ npm run webserver
 ## Caveat
 
 With some TEF Headless units, a firmware upgrade may be required if the audio device cannot be selected.
+
+
+## Autostart on Login
+
+
+### Create Plist
+
+!!! Make sure the server is already working as intended before doing this !!!
+
+Create the file ~/Library/LaunchAgents/org.fmdx.fm-dx.webserver.plist
+
+Replace USERNAME with your username.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>org.fmdx.fm-dx.webserver</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/node</string>
+    <string>/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js</string>
+    <string>run</string>
+    <string>webserver</string>
+  </array>
+  <key>WorkingDirectory</key><string>/Users/USERNAME/fm-dx-webserver</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key><string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    <key>HOME</key><string>/Users/USERNAME</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/Users/USERNAME/fm-dx-webserver/fmdx-webserver.out</string>
+  <key>StandardErrorPath</key><string>/Users/USERNAME/fm-dx-webserver/fmdx-webserver.err</string>
+</dict>
+</plist>
+```
+
+### Load the plist
+
+```sh
+launchctl load ~/Library/LaunchAgents/org.fmdx.fm-dx.webserver.plist
+```
+
+### Start the fm-dx-webserver
+
+```sh
+launchctl start org.fmdx.fm-dx.webserver
+```
+
+### Verify
+
+```sh
+launchctl print gui/$(id -u)|grep fm-dx.webserver
+
+```
+
+### fm-dx-webserver console logs
+
+The logs sent to the console can be read doing.
+
+```sh
+tail ~/fm-dx-webserver/fmdx-webserver.out
+```

@@ -89,7 +89,10 @@ npm run webserver
 
 ## Caveat
 
-With some TEF Headless units, a firmware upgrade may be required if the audio device cannot be selected.
+Some TEF Headless units may require a firmware update if the audio device cannot be selected.
+If this occurs—or if you encounter problems selecting any USB audio device—creating an aggregate audio device in Apple’s **Audio MIDI Setup** utility can resolve the issue.
+
+Credit to **vytska69** on Discord for identifying this workaround.
 
 
 ## Autostart on Login

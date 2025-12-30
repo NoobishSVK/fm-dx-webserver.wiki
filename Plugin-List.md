@@ -15,6 +15,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Logger** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds an RDS log panel and export function for FMLIST. | [💾 GitHub](https://github.com/Highpoint2000/webserver-logger/releases) |
 | **Scanner** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds auto-scanning buttons, stops on RDS detection. | [💾 GitHub](https://github.com/Highpoint2000/webserver-scanner/releases) |
 | **GPS** | [Highpoint2000](https://github.com/Highpoint2000/) | Provides GPS data for the FM-DX web server. | [💾 GitHub](https://github.com/Highpoint2000/GPS/releases) |
+| **RDSExpert** | [Lucas Gallone](https://github.com/LucasGallone/) | An advanced RDS/RBDS decoder with ODA/TMC/EON/RT+ support. | [💾 GitHub](https://github.com/LucasGallone/RDSExpert-Plugin) |
 
 
 ---

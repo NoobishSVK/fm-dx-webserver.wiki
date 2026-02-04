@@ -42,6 +42,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 
 | Plugin | Author | Description | Download |
 |--------|--------|-------------|------------|
+| **Sysinfo** | [Highpoint2000](https://github.com/Highpoint2000/) |  Displays relevant system data on the web interface. | [💾 GitHub](https://github.com/Highpoint2000/Sysinfo) |
 | **Country Flag** | [Highpoint2000](https://github.com/Highpoint2000/) |  Displays the country flag below the TX station data. | [💾 GitHub](https://github.com/Highpoint2000/CountryFlag) |
 | **Metrics Monitor** | [Highpoint2000](https://github.com/Highpoint2000/) |  Displaying RDS, RF and MPX information. | [💾 GitHub](https://github.com/Highpoint2000/MetricsMonitor) |
 | **Station Logos** | [Highpoint2000](https://github.com/Highpoint2000/) | Displays logos for received stations. | [💾 GitHub](https://github.com/Highpoint2000/webserver-station-logos) |

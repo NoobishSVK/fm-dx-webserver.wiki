@@ -16,6 +16,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Scanner** | [Highpoint](https://github.com/Highpoint2000/) | Adds auto-scanning buttons, stops on RDS detection. | [💾 GitHub](https://github.com/Highpoint2000/webserver-scanner/releases) |
 | **GPS** | [Highpoint](https://github.com/Highpoint2000/) | Provides GPS data for the FM-DX web server. | [💾 GitHub](https://github.com/Highpoint2000/GPS/releases) |
 | **RDSExpert** | [Lucas Gallone](https://github.com/LucasGallone/) | An advanced RDS/RBDS decoder with ODA/TMC/EON/RT+ support. | [💾 GitHub](https://github.com/LucasGallone/RDSExpert-Plugin) |
+| **RDS AI Decoder** | [Highpoint](https://github.com/Highpoint2000/) | An AI-powered RDS Encoder for fm-dx-webserver. | [💾 GitHub](https://github.com/Highpoint2000/RDS-AI-Decoder/releases) |
 
 
 ---
@@ -26,7 +27,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 |--------|--------|-------------|----------|
 | **Server list** | [Noobish](https://github.com/NoobishSVK/) | Adds linking of multiple servers through the description panel. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-server-list) |
 | **Weather** | [Noobish](https://github.com/NoobishSVK/) | A neat, simple weather widget. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-weather) |
-| **AI Denoiser** | [Highpoint](https://github.com/Highpoint2000/) | AI-based RNNoise model and a real-time DSP chain to remove background noise. | [💾 GitHub](https://github.com/Highpoint2000/AI-Denoise/releases/) |
+| **AI Denoiser** | [Highpoint](https://github.com/Highpoint2000/) | AI-based models and a real-time DSP chain to remove background noise. | [💾 GitHub](https://github.com/Highpoint2000/AI-Denoise/releases/) |
 | **TropoForecast** | [Highpoint](https://github.com/Highpoint2000/) | Local and regional tropo forecast for FMDX web server. | [💾 GitHub](https://github.com/Highpoint2000/TropoForecast/releases) |
 | **ES Alert** | [Highpoint](https://github.com/Highpoint2000/) | Displays notifications when ES alarms are triggered. | [💾 GitHub](https://github.com/Highpoint2000/ES-Alert/releases) |
 | **DX Alert** | [Highpoint](https://github.com/Highpoint2000/) | Sends DX reception alerts via email or telegram. | [💾 GitHub](https://github.com/Highpoint2000/DX-Alert/releases) |

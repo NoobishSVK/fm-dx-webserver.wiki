@@ -17,7 +17,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **GPS** | [Highpoint](https://github.com/Highpoint2000/) | Provides GPS data for the FM-DX web server. | [💾 GitHub](https://github.com/Highpoint2000/GPS/releases) |
 | **RDSExpert** | [Lucas Gallone](https://github.com/LucasGallone/) | An advanced RDS/RBDS decoder with ODA/TMC/EON/RT+ support. | [💾 GitHub](https://github.com/LucasGallone/RDSExpert-Plugin) |
 | **RDS AI Decoder** | [Highpoint](https://github.com/Highpoint2000/) | An AI-powered RDS Encoder for fm-dx-webserver. | [💾 GitHub](https://github.com/Highpoint2000/RDS-AI-Decoder/releases) |
-
+| **AF Validator** | [Highpoint](https://github.com/Highpoint2000/) | Validates the determined station name for correctness using AF | [💾 GitHub](https://github.com/Highpoint2000/AF-Validator/releases) |
 
 ---
 

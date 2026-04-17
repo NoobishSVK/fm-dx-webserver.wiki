@@ -27,6 +27,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 |--------|--------|-------------|----------|
 | **Server list** | [Noobish](https://github.com/NoobishSVK/) | Adds linking of multiple servers through the description panel. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-server-list) |
 | **Weather** | [Noobish](https://github.com/NoobishSVK/) | A neat, simple weather widget. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-weather) |
+| **Meteor Scatter** | [Highpoint](https://github.com/Highpoint2000/) | Predicts and visualizes optimal real-time hotspots for receiving distant FM radio signals reflected by ionized meteor trails. | [💾 GitHub](https://github.com/Highpoint2000/MeteorScatter/releases/) |
 | **Airplane Scatter** | [Highpoint](https://github.com/Highpoint2000/) | Predicts and visualizes real-time airplane scatter opportunities for FM radio reception. | [💾 GitHub](https://github.com/Highpoint2000/AirplaneScatter/releases/) |
 | **AI Denoiser** | [Highpoint](https://github.com/Highpoint2000/) | AI-based models and a real-time DSP chain to remove background noise. | [💾 GitHub](https://github.com/Highpoint2000/AI-Denoise/releases/) |
 | **TropoForecast** | [Highpoint](https://github.com/Highpoint2000/) | Local and regional tropo forecast for FMDX web server. | [💾 GitHub](https://github.com/Highpoint2000/TropoForecast/releases) |

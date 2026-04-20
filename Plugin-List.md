@@ -47,6 +47,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 
 | Plugin | Author | Description | Download |
 |--------|--------|-------------|------------|
+| **Analog FM Scale** | [Highpoint](https://github.com/Highpoint2000/) |  A very nice analog frequency display for the FM DX web server. | [💾 GitHub](https://github.com/Highpoint2000/AnalogScale) |
 | **LightFX** | [Highpoint](https://github.com/Highpoint2000/) |  Music-controlled light effect for the FMDX web server. | [💾 GitHub](https://github.com/Highpoint2000/LightFX) |
 | **Sysinfo** | [Highpoint](https://github.com/Highpoint2000/) |  Displays relevant system data on the web interface. | [💾 GitHub](https://github.com/Highpoint2000/Sysinfo) |
 | **Country Flag** | [Highpoint](https://github.com/Highpoint2000/) |  Displays the country flag below the TX station data. | [💾 GitHub](https://github.com/Highpoint2000/CountryFlag) |

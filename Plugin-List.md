@@ -81,7 +81,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | Plugin | Author | Description | Download |
 |--------|--------|-------------|----------|
 | **Inactivity monitor** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Adds an user activity monitoring and the option to auto-kick inactive users. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Inactivity-Monitor) |
-| **GPS** | [Highpoint2000](https://github.com/Highpoint2000/) | Adds support for GPS - ideal for servers on the move. | [💾 GitHub](https://github.com/Highpoint2000/GPS/releases) |
+| **GPS** | [Highpoint](https://github.com/Highpoint2000/) | Adds support for GPS - ideal for servers on the move. | [💾 GitHub](https://github.com/Highpoint2000/GPS/releases) |
 | **Automute (Squelch)** | [PE5PVB](https://github.com/PE5PVB/) | Adds auto-mute button based on signal loss. | [💾 GitHub](https://github.com/PE5PVB/automute) |
 | **USA PI Decode** | [asherrf](https://github.com/asherrf/) | Decodes US PI codes into callsigns. | [💾 GitHub](https://github.com/asherrf/USA-PI-Decode) |
 | **PSTRotator** | [Highpoint](https://github.com/Highpoint2000/) | Adds support for PST rotators with azimuth display. | [💾 GitHub](https://github.com/Highpoint2000/PSTRotator/releases) |

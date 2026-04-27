@@ -54,6 +54,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Metrics Monitor** | [Highpoint](https://github.com/Highpoint2000/) |  Displaying RDS, RF and MPX information. | [💾 GitHub](https://github.com/Highpoint2000/MetricsMonitor) |
 | **Station Logos** | [Highpoint](https://github.com/Highpoint2000/) | Displays logos for received stations. | [💾 GitHub](https://github.com/Highpoint2000/webserver-station-logos) |
 | **Extended Description** | [Noobish](https://github.com/NoobishSVK/) | Adds a rich text description field to logs. | [💾 GitHub](https://github.com/NoobishSVK/fm-dx-webserver-plugin-extended-desc) |
+| **Auto Memory** | [Highpoint](https://github.com/Highpoint2000/) | Automatic memory expansion, which organizes received radio stations in an interactive gallery with logo support. | [💾 GitHub](https://github.com/Highpoint2000/AutoMemory) |
 | **Button Presets** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Adds new presets that the user can set. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Button-Presets) |
 | **Station Memory** | [mateuszzpl](https://github.com/mateuszzpl/) | Adds clickable station presets with logos. | [💾 GitHub](https://github.com/mateuszzpl/webserver-station-memory) |
 | **Peak Meter** | [Highpoint](https://github.com/Highpoint2000/) | Displays audio level and integrates with Signal Meter plugin. | [💾 GitHub](https://github.com/Highpoint2000/PeakMeter) |

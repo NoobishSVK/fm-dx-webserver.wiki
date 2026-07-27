@@ -40,6 +40,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Frequency Link** | [Highpoint](https://github.com/Highpoint2000/) | Links external DBs (fmscan, WTFDA, etc.) to FMDX frequencies. | [💾 GitHub](https://github.com/Highpoint2000/FrequencyLink) |
 | **URDS Uploader** | [Highpoint](https://github.com/Highpoint2000/) | Provides automaticly and manual upload functions for the scanner plugin. | [💾 GitHub](https://github.com/Highpoint/URDSupload) |
 | **Discord Chat Bridge** | [simsnet](https://github.com/simsnet/) | Bidirectional chat messaging between Discord and the FM-DX Webserver. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Discord-Chat-Bridge) |
+| **RadioDNS** | [ryanginn](https://github.com/ryanginn/) | RadioDNS/RadioVIS decoder for FM-DX-Webserver. | [💾 GitHub][(https://github.com/simsnet/FM-DX-Webserver-Discord-Chat-Bridge](https://github.com/ryanginn/radiodns-radiovis-plugin-fmdx-webserver)) |
 
 ---
 

@@ -19,6 +19,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **RDS AI Decoder** | [Highpoint](https://github.com/Highpoint2000/) | An AI-powered RDS Encoder for fm-dx-webserver. | [💾 GitHub](https://github.com/Highpoint2000/RDS-AI-Decoder/releases) |
 | **AF Validator** | [Highpoint](https://github.com/Highpoint2000/) | Validates the determined station name for correctness using AF | [💾 GitHub](https://github.com/Highpoint2000/AF-Validator/releases) |
 | **Autotune** | [Highpoint](https://github.com/Highpoint2000/) | Automatically optimizes reception by scanning nearby frequencies to find the perfect balance between the strongest signal and the least interference. | [💾 GitHub](https://github.com/Highpoint2000/Autotune/releases) |
+| **AutoLock** | [Lucas Gallone](https://github.com/LucasGallone/) | Automatic tuning lock using a URL argument, with unlocking upon user logout. | [💾 GitHub](https://github.com/LucasGallone/FMDX_AutoLock-Plugin) |
 ---
 
 ## 🌍 Online Services & Integration
@@ -41,6 +42,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **URDS Uploader** | [Highpoint](https://github.com/Highpoint2000/) | Provides automaticly and manual upload functions for the scanner plugin. | [💾 GitHub](https://github.com/Highpoint/URDSupload) |
 | **Discord Chat Bridge** | [simsnet](https://github.com/simsnet/) | Bidirectional chat messaging between Discord and the FM-DX Webserver. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Discord-Chat-Bridge) |
 | **RadioDNS** | [ryanginn](https://github.com/ryanginn/) | RadioDNS/RadioVIS decoder for FM-DX-Webserver. | [💾 GitHub](https://github.com/ryanginn/radiodns-radiovis-plugin-fmdx-webserver) |
+| **Weather Personal Station** | [Lucas Gallone](https://github.com/LucasGallone/) | Displays detailed readings from a personal weather station. (Requires WeatherUnderground's API key) | [💾 GitHub](https://github.com/LucasGallone/FMDX_PersonalWeatherStation-Plugin) |
 
 ---
 

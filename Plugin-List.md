@@ -42,7 +42,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **URDS Uploader** | [Highpoint](https://github.com/Highpoint2000/) | Provides automaticly and manual upload functions for the scanner plugin. | [💾 GitHub](https://github.com/Highpoint/URDSupload) |
 | **Discord Chat Bridge** | [simsnet](https://github.com/simsnet/) | Bidirectional chat messaging between Discord and the FM-DX Webserver. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Discord-Chat-Bridge) |
 | **RadioDNS** | [ryanginn](https://github.com/ryanginn/) | RadioDNS/RadioVIS decoder for FM-DX-Webserver. | [💾 GitHub](https://github.com/ryanginn/radiodns-radiovis-plugin-fmdx-webserver) |
-| **Weather Personal Station** | [Lucas Gallone](https://github.com/LucasGallone/) | Displays detailed readings from a personal weather station. (Requires WeatherUnderground's API key) | [💾 GitHub](https://github.com/LucasGallone/FMDX_PersonalWeatherStation-Plugin) |
+| **Personal Weather Station** | [Lucas Gallone](https://github.com/LucasGallone/) | Displays detailed readings from a personal weather station. Requires a WeatherUnderground API key.| [💾 GitHub](https://github.com/LucasGallone/FMDX_PersonalWeatherStation-Plugin) |
 
 ---
 

@@ -43,6 +43,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Discord Chat Bridge** | [simsnet](https://github.com/simsnet/) | Bidirectional chat messaging between Discord and the FM-DX Webserver. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Discord-Chat-Bridge) |
 | **RadioDNS** | [ryanginn](https://github.com/ryanginn/) | RadioDNS/RadioVIS decoder for FM-DX-Webserver. | [💾 GitHub](https://github.com/ryanginn/radiodns-radiovis-plugin-fmdx-webserver) |
 | **Personal Weather Station** | [Lucas Gallone](https://github.com/LucasGallone/) | Displays detailed readings from a personal weather station. Requires a WeatherUnderground API key.| [💾 GitHub](https://github.com/LucasGallone/FMDX_PersonalWeatherStation-Plugin) |
+| **RadioText Cover Art** | [DitraXp](https://github.com/DitraXp/) | Displays the cover art of the currently playing song when detected in the Radiotext. | [💾 GitHub](https://github.com/DitraXp/radiotext-coverart) |
 
 ---
 

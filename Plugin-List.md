@@ -66,6 +66,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Analog Signal Meter** | [NO2CW](https://github.com/NO2CW/) | Retro-style analog signal meter UI. | [💾 GitHub](https://github.com/NO2CW/FM-DX-Webserver-analog-signal-meter) |
 | **Announcement Bar** | [simsnet](https://github.com/simsnet/) | Simple, scrolling announcement bar. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Announcement-Bar) |
 | **Discord Invite Button** | [simsnet](https://github.com/simsnet/) | Inline Discord invite button. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Discord-Invite-Button) |
+| **Audiometrix** | [MCelliotG](https://github.com/MCelliotG/) | Real-time audio visualization with smooth, responsive and visually rich meters. | [💾 GitHub](https://github.com/MCelliotG/Audiometrix-plugin-for-FMDX-Webservers) |
 
 ---
 

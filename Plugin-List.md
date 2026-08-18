@@ -20,7 +20,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **AF Validator** | [Highpoint](https://github.com/Highpoint2000/) | Validates the determined station name for correctness using AF | [💾 GitHub](https://github.com/Highpoint2000/AF-Validator/releases) |
 | **Autotune** | [Highpoint](https://github.com/Highpoint2000/) | Automatically optimizes reception by scanning nearby frequencies to find the perfect balance between the strongest signal and the least interference. | [💾 GitHub](https://github.com/Highpoint2000/Autotune/releases) |
 | **AutoLock** | [Lucas Gallone](https://github.com/LucasGallone/) | Automatic tuning lock using a URL argument, with unlocking upon user logout. | [💾 GitHub](https://github.com/LucasGallone/FMDX_AutoLock-Plugin) |
-| **PushOverWatchdog** | [Dragos Ilie](https://github.com/iliedragos/) | Signals monitoring with Pushover alerts sent on signal threshold, modulation loss, RDS loss and stereo indicator instability. Mainly dedicated to engineers. | [💾 GitHub](https://github.com/iliedragos/PushOverWatchdog/) |
+| **PushOverWatchdog** | [Dragos Ilie](https://github.com/iliedragos/) | Signals monitoring with Pushover alerts sent on signal threshold, modulation/signal loss, RDS loss and stereo indicator instability. Mainly dedicated to engineers. | [💾 GitHub](https://github.com/iliedragos/PushOverWatchdog/) |
 ---
 
 ## 🌍 Online Services & Integration

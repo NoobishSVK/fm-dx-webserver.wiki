@@ -21,6 +21,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Autotune** | [Highpoint](https://github.com/Highpoint2000/) | Automatically optimizes reception by scanning nearby frequencies to find the perfect balance between the strongest signal and the least interference. | [💾 GitHub](https://github.com/Highpoint2000/Autotune/releases) |
 | **AutoLock** | [Lucas Gallone](https://github.com/LucasGallone/) | Automatic tuning lock using a URL argument, with unlocking upon user logout. | [💾 GitHub](https://github.com/LucasGallone/FMDX_AutoLock-Plugin) |
 | **PushOverWatchdog** | [Dragos Ilie](https://github.com/iliedragos/) | Signals monitoring with Pushover alerts sent on signal threshold, modulation/signal loss, RDS loss and stereo indicator instability. Mainly dedicated to engineers. | [💾 GitHub](https://github.com/iliedragos/PushOverWatchdog/) |
+| **Updater** | [mm-prg](https://github.com/mm-prg/) | Easily install, update, configure, and manage plugins for your webserver through an interface. | [💾 GitHub](https://github.com/mm-prg/Updater) |
 ---
 
 ## 🌍 Online Services & Integration
@@ -68,6 +69,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Announcement Bar** | [simsnet](https://github.com/simsnet/) | Simple, scrolling announcement bar. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Announcement-Bar) |
 | **Discord Invite Button** | [simsnet](https://github.com/simsnet/) | Inline Discord invite button. | [💾 GitHub](https://github.com/simsnet/FM-DX-Webserver-Discord-Invite-Button) |
 | **Audiometrix** | [MCelliotG](https://github.com/MCelliotG/) | Real-time audio visualization with smooth, responsive and visually rich meters. | [💾 GitHub](https://github.com/MCelliotG/Audiometrix-plugin-for-FMDX-Webservers) |
+| **FavStations** | [mm-prg](https://github.com/mm-prg/) | Organize your favorite stations into multiple lists and quick-tune with visual logo buttons. | [💾 GitHub](https://github.com/mm-prg/FavStations) |
 
 ---
 

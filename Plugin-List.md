@@ -24,7 +24,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Updater** | [mm-prg](https://github.com/mm-prg/) | Easily install, update, configure, and manage plugins for your webserver through an interface. | [💾 GitHub](https://github.com/mm-prg/Updater) |
 | **Konvlachos' Plugins Collection** | [konsvlac1](https://github.com/konsvlac1/) | A collection of multiple plugins: Station Log, Listener Insights, Fair Tuner Sharing, Chat Filter, ... | [💾 GitHub](https://github.com/konsvlac1/fmdx-plugins) |
 | **Scan Guard** | [konsvlac1](https://github.com/konsvlac1/) | Keeps AI crawlers off the site and band-scanning bots off the tuner. | [💾 GitHub](https://github.com/konsvlac1/fmdx-scan-guard) |
-| **Tuner Guard** | [Alexandre Martinat](https://github.com/AlexandreMartinat/) | First-come, first-served tuner control plugin for FM-DX-Webserver. Listen-only mode with popup for subsequent users. | [💾 GitHub](https://github.com/AlexandreMartinat/TunerGuard-Plugin) |
+| **Tuner Guard** | [Alexandre Martinat](https://github.com/AlexandreMartinat/) | First-come, first-served tuner control plugin. Listen-only mode with popup for subsequent users. | [💾 GitHub](https://github.com/AlexandreMartinat/TunerGuard-Plugin) |
 
 ---
 
@@ -50,7 +50,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **RadioDNS** | [ryanginn](https://github.com/ryanginn/) | RadioDNS/RadioVIS decoder for FM-DX-Webserver. | [💾 GitHub](https://github.com/ryanginn/radiodns-radiovis-plugin-fmdx-webserver) |
 | **Personal Weather Station** | [Lucas Gallone](https://github.com/LucasGallone/) | Displays detailed readings from a personal weather station. Requires a WeatherUnderground API key.| [💾 GitHub](https://github.com/LucasGallone/FMDX_PersonalWeatherStation-Plugin) |
 | **RadioText Cover Art** | [DitraXp](https://github.com/DitraXp/) | Displays the cover art of the currently playing song when detected in the Radiotext. | [💾 GitHub](https://github.com/DitraXp/radiotext-coverart) |
-| **Chat Notify** | [Alexandre Martinat](https://github.com/AlexandreMartinat/) | Get every chat message of your FM-DX Webserver as a push notification on your phone, through ntfy. | [💾 GitHub](https://github.com/AlexandreMartinat/ChatNotify-Plugin) |
+| **Chat Notify** | [Alexandre Martinat](https://github.com/AlexandreMartinat/) | Get every chat message of your webserver as a push notification on your phone, through ntfy. | [💾 GitHub](https://github.com/AlexandreMartinat/ChatNotify-Plugin) |
 
 ---
 

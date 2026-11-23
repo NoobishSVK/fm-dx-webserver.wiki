@@ -51,6 +51,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **Personal Weather Station** | [Lucas Gallone](https://github.com/LucasGallone/) | Displays detailed readings from a personal weather station. Requires a WeatherUnderground API key.| [💾 GitHub](https://github.com/LucasGallone/FMDX_PersonalWeatherStation-Plugin) |
 | **RadioText Cover Art** | [DitraXp](https://github.com/DitraXp/) | Displays the cover art of the currently playing song when detected in the Radiotext. | [💾 GitHub](https://github.com/DitraXp/radiotext-coverart) |
 | **Chat Notify** | [Alexandre Martinat](https://github.com/AlexandreMartinat/) | Get every chat message of your webserver as a push notification on your phone, through ntfy. | [💾 GitHub](https://github.com/AlexandreMartinat/ChatNotify-Plugin) |
+| **Video Recorder** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Adds a button to allow client-side video recordings to be made within the servers. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Video-Recorder) |
 
 ---
 

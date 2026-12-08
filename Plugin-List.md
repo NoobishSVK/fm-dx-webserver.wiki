@@ -52,6 +52,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **RadioText Cover Art** | [DitraXp](https://github.com/DitraXp/) | Displays the cover art of the currently playing song when detected in the Radiotext. | [💾 GitHub](https://github.com/DitraXp/radiotext-coverart) |
 | **Chat Notify** | [Alexandre Martinat](https://github.com/AlexandreMartinat/) | Get every chat message of your webserver as a push notification on your phone, through ntfy. | [💾 GitHub](https://github.com/AlexandreMartinat/ChatNotify-Plugin) |
 | **Video Recorder** | [AmateurAudioDude](https://github.com/AmateurAudioDude/) | Adds a button to allow client-side video recordings to be made within the servers. | [💾 GitHub](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Video-Recorder) |
+| **DAB Server Link Integration** | [Samdu72300](https://github.com/samdu72300-stack/) | Adds a button that redirects the user to a MagicDAB server operated by the owner. | [💾 GitHub](https://github.com/samdu72300-stack/liens-vers-dab-plus) |
 
 ---
 

@@ -22,7 +22,7 @@ Community-created plugins that enhance and extend the functionality of the [FM-D
 | **AutoLock** | [Lucas Gallone](https://github.com/LucasGallone/) | Automatic tuning lock using a URL argument, with unlocking upon user logout. | [💾 GitHub](https://github.com/LucasGallone/FMDX_AutoLock-Plugin) |
 | **PushOverWatchdog** | [Dragos Ilie](https://github.com/iliedragos/) | Signals monitoring with Pushover alerts sent on signal threshold, modulation/signal loss, RDS loss and stereo indicator instability. Mainly dedicated to engineers. | [💾 GitHub](https://github.com/iliedragos/PushOverWatchdog/) |
 | **Updater** | [mm-prg](https://github.com/mm-prg/) | Easily install, update, configure, and manage plugins for your webserver through an interface. | [💾 GitHub](https://github.com/mm-prg/Updater) |
-| **Konvlachos' Plugins Collection** | [konsvlac1](https://github.com/konsvlac1/) | A collection of multiple plugins: Station Log, Listener Insights, Fair Tuner Sharing, Chat Filter, ... | [💾 GitHub](https://github.com/konsvlac1/fmdx-plugins) |
+| **Konvlachos' Plugins Collection** | [Konstantinos Vlachos](https://github.com/konvlachos/) | A collection of multiple plugins: Station Log, Listener Insights, Fair Tuner Sharing, Chat Filter, ... | [💾 GitHub](https://github.com/konvlachos/fmdx-plugins) |
 | **Scan Guard** | [konsvlac1](https://github.com/konsvlac1/) | Keeps AI crawlers off the site and band-scanning bots off the tuner. | [💾 GitHub](https://github.com/konsvlac1/fmdx-scan-guard) |
 | **Tuner Guard** | [Alexandre Martinat](https://github.com/AlexandreMartinat/) | First-come, first-served tuner control plugin. Listen-only mode with popup for subsequent users. | [💾 GitHub](https://github.com/AlexandreMartinat/TunerGuard-Plugin) |
 
